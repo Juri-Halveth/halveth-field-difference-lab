@@ -65,5 +65,5 @@ bleiben getrennt dokumentiert.
 Originalmaterial steht unter [Apache-2.0](LICENSE). [NOTICE](NOTICE) und
 [Projektidentität](PROJECT_IDENTITY.md) erhalten Herkunft und Zuordnung.
 
-Zusammenarbeit: [juri@halveth.de](mailto:juri@halveth.de) ·
+[info@halveth.de](mailto:info@halveth.de) ·
 [Portfolio](https://juri-halveth.github.io/)
