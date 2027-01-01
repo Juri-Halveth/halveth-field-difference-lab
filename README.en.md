@@ -1,5 +1,7 @@
 # Field Difference Lab · same starting state, different rule
 
+[HALVETH and LUCINETA · models, cross-checks and local search (German)](https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/SYSTEME.md)
+
 An independent visual model laboratory. Three experiments on the start page compare declared rules for motion and a synthetic software representation boundary; two further rooms explore separate questions. Values in the motion models are dimensionless. This is not a real-world measurement or a target scanner.
 
 [**Try the experiments directly**](https://juri-halveth.github.io/halveth-field-difference-lab/) · [Original German guide](README.md) · [Model source](physics.js)
