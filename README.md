@@ -2,6 +2,8 @@
 
 # Field Difference Lab · gleiche Ausgangslage, andere Regel
 
+[HALVETH und LUCINETA · Modelle, Gegenprobe und Quellensuche](https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/SYSTEME.md)
+
 Was verändert sich, wenn dieselbe Bewegung unter einer anderen Modellregel abläuft? Dieses Browserlabor stellt die Verläufe nebeneinander: drei Experimente auf der Startseite und zwei eigenständige Forschungsräume. Die Werte sind dimensionslos; die Anzeige ist eine Modellsimulation, keine Messreihe.
 
 [**Im Browser direkt ausprobieren**](https://juri-halveth.github.io/halveth-field-difference-lab/) · [Gleichungen und Methoden](README.en.md) · [Quellcode](physics.js)
